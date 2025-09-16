@@ -1,0 +1,29 @@
+body{
+  text-align: center;
+}
+.main-box{
+    display: flex;
+    justify-content:center;
+}
+
+.boxes{
+    height: 100px;
+    width: 100px;
+    margin: 1rem;
+    font-size: 80px;
+    border-radius: 50%;
+    background-color: aquamarine;
+    box-shadow: 10px 10px 10px rgb(2, 72, 49);
+}
+
+.disabled{
+    pointer-events: none;
+}
+
+#Restart{
+    color: White;
+    background-color: black;
+    font-weight: bold;
+    padding: 5px;
+    font-size:2em;
+}
