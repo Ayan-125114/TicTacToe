@@ -1,29 +1,66 @@
 body{
   text-align: center;
+  margin: 0;
+  padding: 0;
 }
+
 .main-box{
-    display: flex;
-    justify-content:center;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* allows boxes to wrap on small screens */
 }
 
 .boxes{
-    height: 100px;
-    width: 100px;
-    margin: 1rem;
-    font-size: 80px;
-    border-radius: 50%;
-    background-color: aquamarine;
-    box-shadow: 10px 10px 10px rgb(2, 72, 49);
+  height: 100px;
+  width: 100px;
+  margin: 1rem;
+  font-size: 80px;
+  border-radius: 50%;
+  background-color: aquamarine;
+  box-shadow: 10px 10px 10px rgb(2, 72, 49);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .disabled{
-    pointer-events: none;
+  pointer-events: none;
 }
 
 #Restart{
-    color: White;
-    background-color: black;
-    font-weight: bold;
-    padding: 5px;
-    font-size:2em;
+  color: white;
+  background-color: black;
+  font-weight: bold;
+  padding: 10px 20px;
+  font-size: 2em;
+  border: none;
+  border-radius: 8px;
+}
+
+/* Tablet screens */
+@media (max-width: 768px){
+  .boxes{
+    height: 80px;
+    width: 80px;
+    font-size: 50px;
+  }
+
+  #Restart{
+    font-size: 1.5em;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 480px){
+  .boxes{
+    height: 60px;
+    width: 60px;
+    font-size: 35px;
+    margin: 0.5rem;
+  }
+
+  #Restart{
+    font-size: 1.2em;
+    padding: 8px 16px;
+  }
 }
